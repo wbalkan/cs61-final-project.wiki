@@ -2,4 +2,4 @@ The database will be organized into 3 tables. One contains the restaurant name a
 
 ![erd_fastfood_nutrition](https://github.com/wbalkan/cs61-final-project/assets/96204851/e72ed4d1-da6e-4dd6-84ad-a79fa4f14197)
 
-.mwb file: 
+[.mwb file](https://github.com/wbalkan/cs61-final-project/blob/main/fastfood_erd.mwb)
