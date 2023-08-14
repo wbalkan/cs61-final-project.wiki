@@ -12,3 +12,5 @@ Before importing, the data was updated while in csv form by 1.) eliminating a co
 After import, I briefly considered decomposing the column containing item names into a column describing the type of food (taco, burger, etc.) and a column with the rest of the name, similar to how we split up car into make and model. However, this did not make sense given the data, as there is not a normalized naming convention as with cars, so this information was not present for many entries. Ultimately, it made the most sense not to decompose any of the data as all entries were atomic.  
 # Post-Import Edits
 The specific errors fixed with the data after import were 1.) 'Mcdo0lds' was changed to 'Mcdonalds' and 2.) a second table was created with only unique rows to eliminate duplicate entries. Other than this, the data fit the implemented schema very well.  
+# Query
+
