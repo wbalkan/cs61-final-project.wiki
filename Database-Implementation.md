@@ -1,0 +1,1 @@
+[SQL Script Implementing schema](https://github.com/wbalkan/cs61-final-project/blob/main/database_implementation.sql)
