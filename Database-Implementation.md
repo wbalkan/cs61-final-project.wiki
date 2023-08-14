@@ -13,4 +13,6 @@ After import, I briefly considered decomposing the column containing item names 
 # Post-Import Edits
 The specific errors fixed with the data after import were 1.) 'Mcdo0lds' was changed to 'Mcdonalds' and 2.) a second table was created with only unique rows to eliminate duplicate entries. Other than this, the data fit the implemented schema very well.  
 # Query
+The question answered: Which fast food restaurant has the highest average fat per item?
+![image](https://github.com/wbalkan/cs61-final-project/assets/96204851/62cf12bb-6c6c-411c-a1b1-561cd60f6b81)
 
