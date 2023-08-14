@@ -1,4 +1,4 @@
-The database was implemented with the following script creating the tables and inserting the data: \\
+The database was implemented with the following script creating the tables and inserting the data:  
 [SQL Script Implementing schema](https://github.com/wbalkan/cs61-final-project/blob/main/database_implementation.sql)
 
 Implemented schema:
