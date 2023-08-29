@@ -16,7 +16,7 @@
     * Item tables (30 minutes)
 * Formatting and styling other intermediate pages (45 minutes)
 * Deploying website and backend without breaking connection. Ended up trying to deploy on vercel, AWS Lambda, firebase, glitch.io, and render while searching for other options as well. I ended up needing to separate the two, deploying the frontend on vercel and the backend on render using [this](https://www.youtube.com/watch?v=poXp9uP8TfM) tutorial. This is not something I have done before, so I was initially under the impression that I needed to deploy to a serverless backend in order to have an option that did not cost any money. After trying to manipulate my original code unsuccessfully, I realized I could deploy the backend to render using a server, and deploy the frontend to vercel, as I was encountering issues with the frontend on render. (...4.5 hours)
-* Write up (1.5 hours)
+* Write up (1 hour)
 
 # References
 Besides the references noted above, I also used the [React docs](https://react.dev/), ChatGPT, and StackOverflow/GitHub/other forums.
