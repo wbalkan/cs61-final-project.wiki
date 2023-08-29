@@ -6,4 +6,4 @@
 * Connected placeholder frontend to this backend using fetch commands. Debugged issue where HTML was being returned instead of JSON (issue with API URL) (2 hours)
 * Designed and sketched website structure, pages, and functionality (30 minutes)
 * Implemented website functionality
-** hello
+    * hello
