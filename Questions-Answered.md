@@ -10,4 +10,4 @@ The initial questions which the database set out to answer were:
 * Which fast foot item has the lowest cholesterol?
 * Which fast food restaurant has the lowest average percentage of calories from fat?
 
-The results of these questions and other similar ones can all be explored on the (frontend)[https://fastfood-nutrition-site.vercel.app/]
+The results of these questions and other similar ones can all be explored on the [frontend](https://fastfood-nutrition-site.vercel.app/)
