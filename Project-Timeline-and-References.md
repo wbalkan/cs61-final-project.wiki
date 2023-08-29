@@ -5,5 +5,6 @@
 * Created a backend using node.js and mysql2 which connects to and queries the database. Referenced [this](https://www.sitepoint.com/using-node-mysql-javascript-client/) tutorial(1 hour)
 * Connected placeholder frontend to this backend using fetch commands. Debugged issue where HTML was being returned instead of JSON (issue with API URL) (2 hours)
 * Designed and sketched website structure, pages, and functionality (30 minutes)
+* Created SQL queries for different pages
 * Implemented website functionality
     * hello
