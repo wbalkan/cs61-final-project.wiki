@@ -7,4 +7,4 @@
 * Designed and sketched website structure, pages, and functionality (30 minutes)
 * Created SQL queries for different pages
 * Implemented website functionality
- * hello
+  * hello
